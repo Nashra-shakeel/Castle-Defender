@@ -1,0 +1,380 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\enemy1ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\enemy1ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\bulletsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\bulletsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\bl\\bulletsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\bl\\bulletsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|d:\\second semester\\oopl\\game(oop) final\\game(oop) (2)\\game(oop)\\game(oop)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\coinsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\coinsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\gamedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\gamedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\bl\\playerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\bl\\playerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\enemy3ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\enemy3ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\playerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\playerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\idraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\idraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\bl\\enemybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\bl\\enemybl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\enemy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\enemy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\enemydl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\enemydl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\charactersdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\charactersdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\playerdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\playerdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\coinsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\coinsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\enemy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\enemy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\dl\\enemy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\dl\\enemy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\ui\\enemy2ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\ui\\enemy2ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\bl\\castlebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\bl\\castlebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\game(oop)\\bl\\coinsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8043A682-4077-4AC3-8B38-FF3DCFD016DB}|GAME(OOP)\\GAME(OOP).csproj|solutionrelative:game(oop)\\bl\\coinsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enemy3UI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy3UI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\Enemy3UI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy3UI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\Enemy3UI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:46:07.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerBL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\PlayerBL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\BL\\PlayerBL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\PlayerBL.cs",
+              "RelativeToolTip": "GAME(OOP)\\BL\\PlayerBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T08:53:44.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoinsDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\CoinsDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\CoinsDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\CoinsDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\CoinsDL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T09:15:00.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\Program.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\Program.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\Program.cs",
+              "RelativeToolTip": "GAME(OOP)\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwJEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T12:37:39.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BulletsBL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\BulletsBL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\BL\\BulletsBL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\BulletsBL.cs",
+              "RelativeToolTip": "GAME(OOP)\\BL\\BulletsBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T08:54:30.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BulletsDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\BulletsDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\BulletsDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\BulletsDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\BulletsDL.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwEsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T09:14:04.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enemy1UI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy1UI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\Enemy1UI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy1UI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\Enemy1UI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:45:47.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameUI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\GameUI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\GameUI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\GameUI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\GameUI.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T12:40:52.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlayerUI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\PlayerUI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\PlayerUI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\PlayerUI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\PlayerUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:50:20.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\GameDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\GameDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\GameDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\GameDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T12:40:25.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDraw.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\IDraw.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\IDraw.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\IDraw.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\IDraw.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:44:30.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EnemyBL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\EnemyBL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\BL\\EnemyBL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\EnemyBL.cs",
+              "RelativeToolTip": "GAME(OOP)\\BL\\EnemyBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T08:53:53.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Enemy1.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy1.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\Enemy1.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy1.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\Enemy1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T19:33:52.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EnemyDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\EnemyDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\EnemyDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\EnemyDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\EnemyDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T09:14:47.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CharactersDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\CharactersDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\CharactersDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\CharactersDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\CharactersDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T09:14:26.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enemy2.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy2.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\Enemy2.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy2.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\Enemy2.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T19:34:02.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CoinsUI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\CoinsUI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\CoinsUI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\CoinsUI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\CoinsUI.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:52:48.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlayerDL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\PlayerDL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\PlayerDL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\PlayerDL.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\PlayerDL.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T09:14:38.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Enemy3.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy3.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\DL\\Enemy3.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\DL\\Enemy3.cs",
+              "RelativeToolTip": "GAME(OOP)\\DL\\Enemy3.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T19:34:24.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Enemy2UI.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy2UI.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\UI\\Enemy2UI.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\UI\\Enemy2UI.cs",
+              "RelativeToolTip": "GAME(OOP)\\UI\\Enemy2UI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:45:56.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CastleBL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\CastleBL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\BL\\CastleBL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\CastleBL.cs",
+              "RelativeToolTip": "GAME(OOP)\\BL\\CastleBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T20:10:04.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CoinsBL.cs",
+              "DocumentMoniker": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\CoinsBL.cs",
+              "RelativeDocumentMoniker": "GAME(OOP)\\BL\\CoinsBL.cs",
+              "ToolTip": "D:\\Second semester\\OOPL\\GAME(OOP) FINAL\\GAME(OOP) (2)\\GAME(OOP)\\GAME(OOP)\\BL\\CoinsBL.cs",
+              "RelativeToolTip": "GAME(OOP)\\BL\\CoinsBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T08:54:41.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
